@@ -10,7 +10,8 @@ import tensorflow as tf
 MAX_CONTEXTS = 0
 MAX_INTERNAL_PATHS = 0
 MAX_PATH_LENGTH = 0
-MAX_RELATIVE_PATH_LENGTH = 0
+# MAX_RELATIVE_PATH_LENGTH = 0
+MAX_RELATIVE_PATH_LENGTH = 10000
 MAX_EXAMPLES_IN_SHARD = 500000
 
 def save_dictionaries(dataset_name, subtok_to_count, node_to_count, max_contexts, max_internal_paths,
